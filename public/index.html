@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="app_title">Smart Reminder App</title>
+    <link rel="stylesheet" href="../src/style.css" />
+    <link rel="manifest" href="./manifest.json" />
+  </head>
+
+  <body>
+    <header class="app-header">
+      <h1 data-i18n="app_title">Smart Reminder App</h1>
+
+      <div class="header-controls">
+        <label for="languageSwitcher" data-i18n="language_label">Language</label>
+        <select id="languageSwitcher">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+        </select>
+      </div>
+
+      <button id="shareBtn" data-i18n="share">Share</button>
+      <button id="profileBtn" data-i18n="profile">Profile</button>
+      <button id="manageGroupsBtn">Groups</button>
+    </header>
+
+    <main class="app-main">
+      <!-- SEARCH -->
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search tasks..."
+        class="search-bar"
+        data-i18n-placeholder="search_placeholder"
+      />
+
+      <!-- SORTING -->
+      <label data-i18n="sort_by">Sort By</label>
+      <select id="sortSelect">
+        <option value="none" data-i18n="sort_none">None</option>
+        <option value="priority" data-i18n="sort_priority">Priority</option>
+        <option value="category" data-i18n="sort_category">Category</option>
+        <option value="date" data-i18n="sort_date">Date Created</option>
+      </select>
+
+      <!-- FILTERS -->
+      <div class="filters">
+        <select id="filterCategory">
+          <option value="all" data-i18n="filter_all_categories">All Categories</option>
+          <option value="general" data-i18n="category_general">General</option>
+          <option value="work" data-i18n="category_work">Work</option>
+          <option value="school" data-i18n="category_school">School</option>
+          <option value="family" data-i18n="category_family">Family</option>
+          <option value="personal" data-i18n="category_personal">Personal</option>
+        </select>
+
+        <select id="filterStatus">
+          <option value="all" data-i18n="filter_all_statuses">All Statuses</option>
+          <option value="todo" data-i18n="status_todo">To Do</option>
+          <option value="inprogress" data-i18n="status_in_progress">In Progress</option>
+          <option value="completed" data-i18n="status_completed">Completed</option>
+        </select>
+
+        <select id="taskViewMode">
+          <option value="all">All Tasks</option>
+          <option value="mine">My Tasks</option>
+          <option value="group">Group Tasks</option>
+        </select>
+      </div>
+
+      <!-- TASK INPUT -->
+      <section class="task-input">
+        <input
+          id="taskTitle"
+          type="text"
+          placeholder="Task title"
+          data-i18n-placeholder="task_title_placeholder"
+        />
+
+        <select id="taskCategory">
+          <option value="general" data-i18n="category_general">General</option>
+          <option value="document renewal" data-i18n="category_document_renewal">Document Renewal</option>
+          <option value="work" data-i18n="category_work">Work</option>
+          <option value="school" data-i18n="category_school">School</option>
+          <option value="family" data-i18n="category_family">Family</option>
+          <option value="personal" data-i18n="category_personal">Personal</option>
+          <option value="health" data-i18n="category_health">Health</option>
+          <option value="fitness" data-i18n="category_fitness">Fitness</option>
+          <option value="automotive" data-i18n="category_automotive">Automotive</option>
+        </select>
+
+        <div class="assignee-row">
+          <span>Assigned to:</span>
+          <div id="assigneeTags" class="tag-container">
+            <span class="tag" data-person="Me">Me</span>
+          </div>
+          <button id="addPersonTagBtn" type="button">+ Add Person</button>
+        </div>
+
+        <label data-i18n="priority">Priority</label>
+        <select id="taskPriority">
+          <option value="low" data-i18n="priority_low">Low</option>
+          <option value="medium" data-i18n="priority_medium">Medium</option>
+          <option value="high" data-i18n="priority_high">High</option>
+        </select>
+        <button id="toggleCalendar" type="button">Calendar View</button>
+        <button id="addTaskBtn" data-i18n="add_task">Add Task</button>
+        <button id="voiceBtn" type="button">🎤</button>
+      </section>
+
+      <!-- NOTIFICATIONS -->
+      <section class="notification-input">
+        <input
+          id="notifyMinutes"
+          type="number"
+          min="1"
+          placeholder="Remind me in minutes"
+          data-i18n-placeholder="remind_placeholder"
+        />
+        <button id="notifyBtn" data-i18n="set_reminder">Set Reminder</button>
+      </section>
+
+      <!-- DASHBOARD -->
+      <div id="dashboard" class="dashboard">
+             <div class="rewards-panel">
+            <h2>Rewards</h2>
+             <p id="rewardMessage">Complete tasks to earn points!</p>
+             <p>Points: <span id="rewardPoints">0</span></p>
+             <p>Level: <span id="rewardLevel">1</span></p>
+          </div>
+
+           <div class="dash-card">
+              <h3 data-i18n="dash_total_tasks">Total Tasks</h3>
+              <p id="dashTotal">0</p>
+         </div>
+
+          
+         <div class="dash-card">
+            <h3 data-i18n="dash_completed">Completed</h3>
+            <p id="dashCompleted">0</p>
+          </div>
+
+         <div class="dash-card">
+             <h3 data-i18n="dash_in_progress">In Progress</h3>
+             <p id="dashInProgress">0</p>
+         </div>
+
+          <div class="dash-card">
+              <h3 data-i18n="dash_todo">To Do</h3>
+              <p id="dashTodo">0</p>
+           </div>
+
+           <div class="dash-card">
+               <h3 data-i18n="dash_percent">Completion %</h3>
+               <p id="dashPercent">0%</p>
+           </div>
+       </div>
+
+      <!-- CALENDAR -->
+      <div id="calendarView" class="calendar hidden">
+
+        <div id="calendarHeader">
+          <button id="prevMonth">◀</button>
+          <h3 id="calendarMonth"></h3>
+          <button id="nextMonth">▶</button>
+          <button id="closeCalendar" type="button" data-i18n="back">Back</button>
+
+        </div>
+
+        <div id="calendarGrid" class="calendar-grid"></div>
+
+      </div>
+
+      <!-- TASK BOARD -->
+      <section id="taskBoardSection" class="task-board">
+        <div class="column">
+          <h2 data-i18n="column_todo">To Do</h2>
+          <div id="todoColumn" class="task-column"></div>
+        </div>
+
+        <div class="column">
+          <h2 data-i18n="column_in_progress">In Progress</h2>
+          <div id="inProgressColumn" class="task-column"></div>
+        </div>
+
+        <div class="column">
+          <h2 data-i18n="column_completed">Completed</h2>
+          <div id="completedColumn" class="task-column"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- EXPORT BUTTON -->
+    <button id="exportBtn" data-i18n="export">Export</button>
+
+    <!-- MODAL OVERLAY -->
+    <div id="modalOverlay" class="modal-overlay hidden"></div>
+
+    <!-- PROFILE MODAL -->
+    <div id="profileModal" class="modal hidden">
+      <h2 data-i18n="profile_title">Profile</h2>
+
+      <label data-i18n="your_name">Your Name</label>
+      <input id="profileName" type="text" />
+
+      <label data-i18n="your_avatar">Avatar URL</label>
+      <input id="profileAvatar" type="text" />
+
+      <label data-i18n="theme">Theme</label>
+      <select id="profileTheme">
+        <option value="light" data-i18n="theme_light">Light</option>
+        <option value="dark" data-i18n="theme_dark">Dark</option>
+      </select>
+
+      <button id="saveProfileBtn" data-i18n="save">Save</button>
+      <button id="closeProfileBtn" data-i18n="close">Close</button>
+    </div>
+
+    <!-- COMMENTS MODAL -->
+    <div id="commentModal" class="modal hidden">
+      <h3 data-i18n="comments_title">Task Comments</h3>
+
+      <div id="commentList"></div>
+
+      <textarea
+        id="newComment"
+        placeholder="Add a comment..."
+        data-i18n-placeholder="add_comment"
+      ></textarea>
+
+      <button id="saveCommentBtn" data-i18n="save_comment">Save Comment</button>
+      <button id="closeCommentBtn" data-i18n="close">Close</button>
+    </div>
+
+    <!-- PEOPLE SELECTOR MODAL -->
+    <div id="peopleModal" class="modal hidden">
+      <h3>Select People</h3>
+
+      <div id="peopleList"></div>
+
+      <div class="people-modal-actions">
+        <input id="newPersonName" type="text" placeholder="Add new person" />
+        <button id="addPersonDirectBtn" type="button">Add</button>
+      </div>
+
+      <div id="groupAssignSection">
+        <h3>Assign Whole Group</h3>
+        <div id="groupAssignButtons"></div>
+      </div>
+
+      <button id="savePeopleSelectionBtn" type="button">Save</button>
+      <button id="closePeopleModalBtn" type="button">Close</button>
+    </div>
+
+    <!-- GROUP MANAGER MODAL -->
+    <div id="groupModal" class="modal hidden">
+      <h3>Group Manager</h3>
+
+      <div id="groupList"></div>
+
+      <div class="group-add">
+        <input id="newGroupName" type="text" placeholder="New group name" />
+        <button id="addGroupBtn" type="button">Add Group</button>
+      </div>
+
+      <div id="groupMembersSection" class="hidden">
+        <h4>Members of <span id="currentGroupName"></span></h4>
+        <div id="groupMemberList"></div>
+
+        <div class="member-add">
+          <input id="newMemberName" type="text" placeholder="New member name" />
+          <button id="addMemberBtn" type="button">Add Member</button>
+        </div>
+      </div>
+
+      <button id="closeGroupModalBtn" type="button">Close</button>
+    </div>
+
+    <!-- NEW EVENT MODAL -->
+<div id="newEventModal" class="modal hidden">
+  <h3>Create Event</h3>
+
+  <label>Title</label>
+  <input id="eventTitle" type="text">
+
+  <label>Category</label>
+  <select id="eventCategory">
+    <option value="general">General</option>
+    <option value="work">Work</option>
+    <option value="school">School</option>
+    <option value="family">Family</option>
+    <option value="personal">Personal</option>
+  </select>
+
+  <label>Priority</label>
+  <select id="eventPriority">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+
+  <label>Date</label>
+  <input id="eventDate" type="date">
+
+  <button id="saveEventBtn">Save Event</button>
+  <button id="closeEventModalBtn">Close</button>
+</div>
+
+     <!-- DELETE CONFIRMATION MODAL -->
+    <div id="deleteConfirmModal" class="modal hidden">
+     <h3 data-i18n="delete_confirm_title">Delete Task</h3>
+     <p data-i18n="delete_confirm_message">Are you sure you want to delete this task?</p>
+
+     <div class="modal-actions">
+       <button id="confirmDeleteBtn" class="danger-btn" data-i18n="delete_yes">Yes, Delete</button>
+       <button id="cancelDeleteBtn" data-i18n="delete_no">Cancel</button>
+      </div>
+     </div>
+
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+      <button id="navTasks" data-i18n="nav_tasks">Tasks</button>
+      <button id="navDashboard" data-i18n="nav_dashboard">Dashboard</button>
+      <button id="navCalendar" data-i18n="nav_calendar">Calendar</button>
+
+    </nav>
+
+        <!-- MAIN JS -->
+    <script src="./main.js"></script>
+  </body>
+</html>

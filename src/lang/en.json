@@ -1,0 +1,9 @@
+{
+  "app_title": "Smart Reminder App",
+  "language_label": "Language",
+  "add_task_button": "Add Task",
+  "task_title_placeholder": "Task title",
+  "status_todo": "To Do",
+  "status_inprogress": "In Progress",
+  "status_completed": "Completed"
+}

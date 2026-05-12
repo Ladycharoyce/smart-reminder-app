@@ -1,0 +1,9 @@
+{
+  "name": "Smart Reminder App",
+  "short_name": "Reminders",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#2563eb",
+  "icons": []
+}

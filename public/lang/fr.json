@@ -1,0 +1,100 @@
+{
+  "app_title": "Application de Rappels",
+  "task_title_placeholder": "Titre de la tâche...",
+  "add_task": "Ajouter une tâche",
+
+  "category_general": "Général",
+  "category_work": "Travail",
+  "category_school": "École",
+  "category_family": "Famille",
+  "category_home": "Maison",
+  "category_personal": "Personnel",
+  "category_document_renewal": "Renouvellement de Documents",
+  "category_health": "Santé",
+  "category_fitness": "Fitness",
+  "category_automotive": "Automobile",
+
+  "search_placeholder": "Rechercher des tâches...",
+  "rewards_title": "Récompenses",
+  "points": "Points",
+  "level": "Niveau",
+
+  "comments_title": "Commentaires de la tâche",
+  "add_comment": "Ajouter un commentaire...",
+  "save_comment": "Enregistrer le commentaire",
+  "close": "Fermer",
+
+  "remind_placeholder": "Rappelle-moi en minutes",
+  "set_reminder": "Définir un rappel",
+
+  "column_todo": "À Faire",
+  "column_in_progress": "En Cours",
+  "column_completed": "Terminé",
+
+  "filter_all_categories": "Toutes les catégories",
+  "filter_all_statuses": "Tous les statuts",
+
+  "status_todo": "À faire",
+  "status_in_progress": "En cours",
+  "status_completed": "Terminé",
+
+  "share": "Partager",
+  "export": "Exporter",
+
+  "profile": "Profil",
+  "profile_settings": "Paramètres du profil",
+  "your_name": "Votre nom",
+  "your_avatar": "URL de l'avatar",
+
+  "theme": "Thème",
+  "theme_light": "Clair",
+  "theme_dark": "Sombre",
+  "theme_high_contrast": "Contraste Élevé",
+
+  "save": "Enregistrer",
+  "save_button": "Enregistrer",
+  "close_button": "Fermer",
+
+  "reward_start": "Complétez des tâches pour gagner des récompenses !",
+  "reward_low": "Bon début, continuez.",
+  "reward_mid": "Beaux progrès !",
+  "reward_high": "Incroyable ! Vous êtes en feu !",
+
+  "nav_tasks": "Tâches",
+  "nav_dashboard": "Tableau de bord",
+  "nav_calendar": "Calendrier",
+
+  "day_sun": "Dim",
+  "day_mon": "Lun",
+  "day_tue": "Mar",
+  "day_wed": "Mer",
+  "day_thu": "Jeu",
+  "day_fri": "Ven",
+  "day_sat": "Sam",
+
+  "month_jan": "Janvier",
+  "month_feb": "Février",
+  "month_mar": "Mars",
+  "month_apr": "Avril",
+  "month_may": "Mai",
+  "month_jun": "Juin",
+  "month_jul": "Juillet",
+  "month_aug": "Août",
+  "month_sep": "Septembre",
+  "month_oct": "Octobre",
+  "month_nov": "Novembre",
+  "month_dec": "Décembre",
+
+  "back": "Retour",
+
+  "dash_total_tasks": "Tâches Totales",
+  "dash_completed": "Terminées",
+  "dash_in_progress": "En Cours",
+  "dash_todo": "À Faire",
+  "dash_percent": "Pourcentage",
+
+  "delete_confirm_title": "Supprimer la Tâche",
+  "delete_confirm_message": "Êtes-vous sûr de vouloir supprimer cette tâche?",
+  "delete_yes": "Oui, Supprimer",
+  "delete_no": "Annuler"
+}

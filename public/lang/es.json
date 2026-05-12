@@ -1,0 +1,99 @@
+{
+  "app_title": "Aplicación de Recordatorios",
+  "task_title_placeholder": "Título de la tarea...",
+  "add_task": "Agregar tarea",
+
+  "category_general": "General",
+  "category_work": "Trabajo",
+  "category_school": "Escuela",
+  "category_family": "Familia",
+  "category_home": "Casa",
+  "category_personal": "Personal",
+  "category_document_renewal": "Renovación de Documentos",
+  "category_health": "Salud",
+  "category_fitness": "Acondicionamiento Físico",
+  "category_automotive": "Automotriz",
+
+  "search_placeholder": "Buscar tareas...",
+  "rewards_title": "Recompensas",
+  "points": "Puntos",
+  "level": "Nivel",
+
+  "comments_title": "Comentarios de la tarea",
+  "add_comment": "Agregar un comentario...",
+  "save_comment": "Guardar comentario",
+  "close": "Cerrar",
+
+  "remind_placeholder": "Recuérdame en minutos",
+  "set_reminder": "Establecer recordatorio",
+
+  "column_todo": "Por Hacer",
+  "column_in_progress": "En Progreso",
+  "column_completed": "Completado",
+
+  "filter_all_categories": "Todas las categorías",
+  "filter_all_statuses": "Todos los estados",
+
+  "status_todo": "Por hacer",
+  "status_in_progress": "En progreso",
+  "status_completed": "Completado",
+
+  "share": "Compartir",
+  "export": "Exportar",
+
+  "profile": "Perfil",
+  "profile_settings": "Configuración del perfil",
+  "your_name": "Tu nombre",
+  "your_avatar": "URL del avatar",
+
+  "theme": "Tema",
+  "theme_light": "Claro",
+  "theme_dark": "Oscuro",
+  "theme_high_contrast": "Alto Contraste",
+
+  "save": "Guardar",
+  "save_button": "Guardar",
+  "close_button": "Cerrar",
+
+  "reward_start": "¡Completa tareas para ganar recompensas!",
+  "reward_low": "Buen comienzo, sigue así.",
+  "reward_mid": "¡Gran progreso!",
+  "reward_high": "¡Increíble! ¡Estás en racha!",
+
+  "nav_tasks": "Tareas",
+  "nav_dashboard": "Panel",
+  "nav_calendar": "Calendario",
+
+  "day_sun": "Dom",
+  "day_mon": "Lun",
+  "day_tue": "Mar",
+  "day_wed": "Mié",
+  "day_thu": "Jue",
+  "day_fri": "Vie",
+  "day_sat": "Sáb",
+
+  "month_jan": "Enero",
+  "month_feb": "Febrero",
+  "month_mar": "Marzo",
+  "month_apr": "Abril",
+  "month_may": "Mayo",
+  "month_jun": "Junio",
+  "month_jul": "Julio",
+  "month_aug": "Agosto",
+  "month_sep": "Septiembre",
+  "month_oct": "Octubre",
+  "month_nov": "Noviembre",
+  "month_dec": "Diciembre",
+
+  "back": "Atrás", 
+  "dash_total_tasks": "Tareas Totales",
+  "dash_completed": "Completadas",
+  "dash_in_progress": "En Progreso",
+  "dash_todo": "Por Hacer",
+  "dash_percent": "Porcentaje Completado",
+
+  "delete_confirm_title": "Eliminar Tarea",
+  "delete_confirm_message": "¿Estás seguro de que deseas eliminar esta tarea?",
+  "delete_yes": "Sí, Eliminar",
+  "delete_no": "Cancelar"
+}
